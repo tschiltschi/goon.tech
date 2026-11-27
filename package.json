@@ -1,0 +1,19 @@
+{
+  "name": "gooni-tech",
+  "version": "1.0.0",
+  "description": "gooni.tech – Programmieren lernen in kleinen Lektionen mit XP, Streaks und Fortschritt.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
