@@ -146,7 +146,7 @@
       h('section', { class: 'hero' },
         h('div', null,
           h('h1', null, 'Programmieren lernen. ', h('span', { class: 'accent' }, '5 Minuten am Tag.')),
-          h('p', { class: 'lead' }, 'Kurze, spielerische Lektionen für Python, JavaScript, HTML & CSS und Java. Sammle XP, halte deine Serie und sieh deinen Fortschritt wachsen.'),
+          h('p', { class: 'lead' }, 'Kurze, spielerische Lektionen für Python, JavaScript, HTML & CSS, Java und C++. Sammle XP, halte deine Serie und sieh deinen Fortschritt wachsen.'),
           h('div', { class: 'hero-actions' },
             h('a', { class: 'btn lg', href: '#/register' }, 'Jetzt kostenlos starten'),
             h('a', { class: 'btn secondary lg', href: '#/login' }, 'Ich habe schon ein Konto'))),

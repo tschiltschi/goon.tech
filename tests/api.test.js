@@ -40,7 +40,7 @@ function correctAnswer(ex) {
 }
 
 test('content is well formed', () => {
-  assert.equal(content.courses.length, 4);
+  assert.equal(content.courses.length, 5);
   for (const course of content.courses) {
     assert.ok(course.lessonOrder.length >= 9, `${course.id} has enough lessons`);
     for (const id of course.lessonOrder) {

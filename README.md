@@ -10,6 +10,7 @@ Kurse zum Start:
 | ⚡ JavaScript | Grundlagen · Logik & Schleifen · Arrays, Objekte & Funktionen | 9 |
 | 🎨 HTML & CSS | HTML-Grundlagen · CSS-Grundlagen · Profi-Wissen | 9 |
 | ☕ Java | Grundlagen · Kontrollfluss · Objektorientierung | 9 |
+| ⚙️ C++ | Grundlagen · Kontrollfluss · Funktionen & Objekte | 9 |
 
 ## Funktionen
 

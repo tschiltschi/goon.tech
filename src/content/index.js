@@ -1,6 +1,6 @@
 'use strict';
 
-const RAW = [require('./python'), require('./javascript'), require('./htmlcss'), require('./java')];
+const RAW = [require('./python'), require('./javascript'), require('./htmlcss'), require('./java'), require('./cpp')];
 
 const courses = [];
 const courseById = new Map();
